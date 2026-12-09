@@ -14,9 +14,12 @@ An unofficial, fan-made Android companion app to track the 10 Patrol cards for t
 
 * **Two themes**: Boardgame theme and a modern dark theme. Language and theme choices are saved automatically.
 
+<img width="388" height="855" alt="image" src="https://github.com/user-attachments/assets/45086640-647e-4f27-ab39-cf8342edd85d" />
+<img width="388" height="855" alt="image" src="https://github.com/user-attachments/assets/b07bed22-30c0-477f-9a63-e6d169a7318c" />
+
 ## Installation
 
-1. Download the latest `.apk` from the releases.
+1. Download the latest `.apk` from the [releases](https://github.com/dmegatool/maquis-patrol-tracker/releases).
 
 2. Open the file on your Android phone and allow installation from unknown sources if prompted.
 
